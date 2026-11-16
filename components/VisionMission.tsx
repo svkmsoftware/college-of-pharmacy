@@ -36,7 +36,7 @@ export default function VisionMission() {
             {/* Action Button: Admission Portal Link */}
             <div className="flex flex-wrap items-center gap-3 w-full md:w-auto justify-start md:justify-end">
               <a
-                href="https://sdcappscs.svkm.ac.in:44300/irj/portal"
+                href="https://sdc-appap2.svkm.ac.in:50201/irj/portal"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative inline-flex items-center gap-2 rounded-full bg-yellow-400 px-5 py-2.5 text-xs sm:text-sm font-bold text-[#132347] shadow-lg transition-all duration-300 hover:scale-105 hover:bg-yellow-300 hover:shadow-yellow-400/50"
