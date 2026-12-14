@@ -96,7 +96,7 @@ export default function VisionMission() {
               </li>
               <li>
                 To nurture holistic development of pharmacists contributing to
-                socio-healthcare systems.
+                socio-healthcare systems
               </li>
             </ul>
           </motion.div>
